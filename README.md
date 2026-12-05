@@ -85,6 +85,15 @@ Trace & Learn (letters and numbers):
 <script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/tracing.js" defer></script>
 ```
 
+## devanagari.js
+
+Hindi Letters (Devanagari tracing: vowels, consonants, joined letters and numbers):
+
+```html
+<div data-spiderclimbs-devanagari></div>
+<script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/devanagari.js" defer></script>
+```
+
 ## pixelart.js
 
 Pixel Art by Number:
@@ -291,6 +300,29 @@ Paste this where the game should appear:
 
 `tracing-demo.html` in this folder is a demo page.
 
+# Embed code: Hindi Letters (Devanagari tracing)
+
+A tracing game for every letter of the Devanagari script, the alphabet used for Hindi, Marathi, Nepali and Sanskrit. It has four sets: 13 vowels (स्वर: अ आ इ ई उ ऊ ऋ ए ऐ ओ औ अं अः), 36 consonants (व्यंजन: क to ह, plus ळ, ड़ and ढ़), 4 joined letters (संयुक्त: क्ष त्र ज्ञ श्र) and the numbers ० to ९. It works like Trace & Learn. A pencil first writes the letter one stroke at a time in the usual school order: the body of the letter first, then the standing line, and the headline (शिरोरेखा) last. Then kids trace it with a finger or mouse, starting at the numbered green dot and following the arrow. The tracing pad has four lines: the matra line, the headline, the baseline and a lower line.
+
+Each letter shows a picture word with the letter picked out in orange (अ अनानास 🍍, क कबूतर 🕊️, ज्ञ ज्ञानी 📚), how to say it, and its English meaning. Numbers show that many things to count with the Hindi number word. The 🔈 Hear button reads the letter and word aloud with the browser's own Hindi voice, where the device has one, and the word is also read out when a letter is finished. Finished letters get a ✓ on their button (saved in the browser).
+
+Paste this where the game should appear:
+
+```html
+<div data-spiderclimbs-devanagari></div>
+<script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/devanagari.js" defer></script>
+```
+
+| Attribute | Example | What it does |
+| --- | --- | --- |
+| `data-set` | `data-set="consonants"` | First set to show: `vowels`, `consonants`, `conjuncts` or `numbers` |
+| `data-sets` | `data-sets="vowels,consonants"` | Which sets to offer |
+| `data-char` | `data-char="क"` | First letter to show |
+| `data-lang` | `data-lang="hi"` | Show the buttons and messages in Hindi (default English) |
+| `data-sound` | `data-sound="off"` | Start with sound off |
+
+The learn box can show it as a tab too: add `hindi` to its `data-tabs`, for example `data-tabs="add,subtract,multiply,divide,tracing,hindi"`. `devanagari-demo.html` in this folder is a demo page.
+
 # Embed code: Pixel Art by Number
 
 A color-by-number game with 176 pixel pictures in eight topics: Animals (1–17), Plants (18–34), Planets and space (35–51), Cars (52–68), Christmas (69–84), Halloween (85–100), Anime (101–136) and Detailed for adults (137–176). The Anime topic is a full 6 × 6 page. It has 18 original chibi characters drawn for this game (not characters from any show), 13 cute kawaii friends (kitty, bunny, panda, shiba pup, frog, strawberry, boba tea, mochi, rainbow cloud, star, cupcake, lucky cat and unicorn), plus onigiri, ramen, dango, a carp streamer and a torii gate. The Detailed topic has 40 finer pictures on a 100 × 100 grid (10,000 squares, up to 30 colors each). The first 20 are scenes: Sunset Lake, Starry Village, The Great Wave, Mandala, Rose Window, Hot Air Balloons, Lighthouse at Dusk, Cherry Blossom Temple, Northern Lights, Koi Pond, Peacock, Autumn Path, City Lights, Tropical Sunset, Monarch Butterfly, Fruit Still Life, Desert Caravan, Fairy-tale Castle, Moonlight Owl and Tall Ship. The other 20 (157–176) are manga pictures of one original girl drawn for this game, in scenes such as a sunny desk, a cherry blossom walk, a summer festival, a snow day, a cafe, fireworks, an aquarium and a classroom at dusk. Zoom in to read the numbers, use the hand to move around, and progress is saved as you go.
@@ -409,8 +441,8 @@ Paste this where the box should appear:
 
 | Attribute | Example | What it does |
 | --- | --- | --- |
-| `data-tab` | `data-tab="tracing"` | Tab to open first: `add`, `subtract`, `multiply`, `divide` or `tracing` |
-| `data-tabs` | `data-tabs="add,subtract"` | Which tabs to show, in order |
+| `data-tab` | `data-tab="tracing"` | Tab to open first: `add`, `subtract`, `multiply`, `divide`, `tracing` or `hindi` |
+| `data-tabs` | `data-tabs="add,subtract"` | Which tabs to show, in order. `hindi` (Hindi Letters) is not shown unless you list it |
 | `data-sound` | `data-sound="off"` | Start with sound off |
 | `data-speed` | `data-speed="slow"` | Animation speed for the math tabs |
 | `data-base` | `data-base="https://example.com/embed/"` | Load the scripts from your own server |
