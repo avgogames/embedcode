@@ -131,7 +131,7 @@ Spider Climb Racing:
 <script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/racing.js" defer></script>
 ```
 
-Drawn with PixiJS v8, with Spine 4.2 skeletons for the vehicles, drivers and steering wheel. The script loads PixiJS and the Spine runtime from jsDelivr, and the Spine files from the `racing-spine/` folder in this repository (keep it next to `racing.js` if you host the files yourself, or point `data-assets` at it). The Spine runtime is under the Spine Runtimes License, which asks each site that uses it to have a Spine editor license.
+Drawn with PixiJS v8, with Spine 4.2 skeletons for the vehicles, drivers, steering wheel, and the animals and people in the fields. The script loads PixiJS and the Spine runtime from jsDelivr, and the Spine files from the `racing-spine/` folder in this repository (keep it next to `racing.js` if you host the files yourself, or point `data-assets` at it). The Spine runtime is under the Spine Runtimes License, which asks each site that uses it to have a Spine editor license.
 
 ## spidercode.js
 
