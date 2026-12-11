@@ -29,6 +29,25 @@ Printables tabs: coloring pages and math worksheets:
 <script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/tabs.js" defer></script>
 ```
 
+## coloring.js, math-coloring.js, worksheets.js
+
+The printables tabs split into three separate boxes (use any of them on their own):
+
+```html
+<div data-spiderclimbs-coloring></div>
+<script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/coloring.js" defer></script>
+```
+
+```html
+<div data-spiderclimbs-math-coloring></div>
+<script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/math-coloring.js" defer></script>
+```
+
+```html
+<div data-spiderclimbs-worksheets></div>
+<script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/worksheets.js" defer></script>
+```
+
 ## typing.js
 
 Spider Climb Typing game:
@@ -194,6 +213,40 @@ You can put several boxes on one page; load the script once.
 - The styles all start with `sct`, so they won't clash with your site's CSS.
 - The tabs work with the keyboard (arrow keys, Home, End) and screen readers.
 - `tabs-demo.html` in this folder is a demo page using the embed code (`index.html` is the same page).
+
+# Embed code: separate coloring and worksheet boxes
+
+The three tabs of the printables box are also available as three separate embed scripts. Each one shows a single box with no tab bar, so you can put them in different places or on different pages.
+
+Science coloring pages:
+
+```html
+<div data-spiderclimbs-coloring></div>
+<script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/coloring.js" defer></script>
+```
+
+Math coloring pages:
+
+```html
+<div data-spiderclimbs-math-coloring></div>
+<script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/math-coloring.js" defer></script>
+```
+
+Math worksheets (Grade 1 to 6):
+
+```html
+<div data-spiderclimbs-worksheets></div>
+<script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/worksheets.js" defer></script>
+```
+
+| Attribute | Example | What it does |
+| --- | --- | --- |
+| `data-grade` | `data-grade="3"` | Worksheets only: grade that opens first (1 to 6) |
+| `data-title` | `data-title="Free coloring pages"` | Heading above the box. `data-title="off"` hides it. |
+| `data-base` | `data-base="https://example.com/printables/"` | Load the files from your own server instead |
+| `data-fullscreen` | `data-fullscreen="off"` | Hide the full screen button |
+
+They work on the same page as each other and as tabs.js. When you add coloring pages, update the page list in coloring.js or math-coloring.js as well as in tabs.js. `coloring-demo.html`, `math-coloring-demo.html` and `worksheets-demo.html` in this folder are demo pages.
 
 # Embed code: Spider Climb Typing game
 
