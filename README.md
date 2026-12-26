@@ -214,7 +214,7 @@ You can put several boxes on one page; load the script once.
 - jsDelivr caches `@main` for up to 12 hours, so new files can take that long to show. For a fixed version, use a commit instead of `main`, for example `@95e935c`.
 - The styles all start with `sct`, so they won't clash with your site's CSS.
 - The tabs work with the keyboard (arrow keys, Home, End) and screen readers.
-- `tabs-demo.html` in this folder is a demo page using the embed code (`index.html` is the same page).
+- `tabs-demo.html` in this folder is a demo page using the embed code. `index.html` is the embed codes page: pick an embed, set its options and copy the code.
 
 # Embed code: separate coloring and worksheet boxes
 
