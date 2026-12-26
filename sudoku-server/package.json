@@ -1,0 +1,10 @@
+{
+  "name": "spiderclimbs-sudoku-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small API between the 3D Sudoku embed (embed/sudoku.js) and a MySQL database",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "setup-db": "node server.js --setup" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "bcryptjs": "^2.4.3", "mysql2": "^3.11.0" }
+}

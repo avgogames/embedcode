@@ -524,10 +524,10 @@ The plain, readable scripts and the tools that build them are kept in the avgoga
 
 ## 3D Sudoku
 
-3D sudoku board (three.js) with username + PIN sign-in, save and continue, restart, timer and best times. Run `sudoku-setup.sql` once in the Supabase SQL Editor.
+3D sudoku board (three.js) with username + PIN sign-in, save and continue, restart, timer and best times. Sign-ins and saves go to your MySQL database through the small Node.js server in `sudoku-server/` (Hostinger setup steps in `sudoku-server/README.md`). Put the server's address in `data-api`; without it only "Play without saving" works.
 
 ```html
-<div data-spiderclimbs-sudoku></div>
+<div data-spiderclimbs-sudoku data-api="https://api.yoursite.com/"></div>
 <script src="https://cdn.jsdelivr.net/gh/avgogames/embedcode@main/sudoku.js"></script>
 ```
 
